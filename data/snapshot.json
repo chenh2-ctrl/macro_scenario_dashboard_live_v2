@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:35:12Z",
+  "generated_at": "2026-12-08T15:35:51Z",
   "mode": "fred_synced_plus_manual_ism_capex",
   "notes": "Initial researched snapshot for 2026-10-27. Update from FRED to replace market indicators. Monthly qualitative indicators require release checks.",
   "metrics": {
@@ -100,7 +100,7 @@
       "unit": "%"
     },
     "productivity": {
-      "value": 2.058,
+      "value": 2.388,
       "asof": "2026-07-01",
       "source": "FRED / OPHNFB",
       "url": "https://fred.stlouisfed.org/series/OPHNFB",
