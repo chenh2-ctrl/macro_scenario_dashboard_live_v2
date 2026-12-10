@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T01:53:42Z",
+  "generated_at": "2026-12-10T05:44:55Z",
   "mode": "fred_synced_plus_manual_ism_capex",
   "notes": "Initial researched snapshot for 2026-10-27. Update from FRED to replace market indicators. Monthly qualitative indicators require release checks.",
   "metrics": {
     "brent": {
-      "value": 98.28,
-      "asof": "2026-12-01",
+      "value": 101.36,
+      "asof": "2026-12-08",
       "source": "FRED / DCOILBRENTEU",
       "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "frequency": "daily",
       "unit": "USD/bbl"
     },
     "dgs2": {
-      "value": 4.79,
-      "asof": "2026-12-07",
+      "value": 4.83,
+      "asof": "2026-12-08",
       "source": "FRED / DGS2",
       "url": "https://fred.stlouisfed.org/series/DGS2",
       "frequency": "daily",
@@ -21,39 +21,39 @@
     },
     "dgs10": {
       "value": 5.01,
-      "asof": "2026-12-07",
+      "asof": "2026-12-08",
       "source": "FRED / DGS10",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "frequency": "daily",
       "unit": "%"
     },
     "dgs30": {
-      "value": 5.37,
-      "asof": "2026-12-07",
+      "value": 5.38,
+      "asof": "2026-12-08",
       "source": "FRED / DGS30",
       "url": "https://fred.stlouisfed.org/series/DGS30",
       "frequency": "daily",
       "unit": "%"
     },
     "tips10": {
-      "value": 2.89,
-      "asof": "2026-12-07",
+      "value": 2.88,
+      "asof": "2026-12-08",
       "source": "FRED / DFII10",
       "url": "https://fred.stlouisfed.org/series/DFII10",
       "frequency": "daily",
       "unit": "%"
     },
     "breakeven10": {
-      "value": 2.13,
-      "asof": "2026-12-08",
+      "value": 2.11,
+      "asof": "2026-12-09",
       "source": "FRED / T10YIE",
       "url": "https://fred.stlouisfed.org/series/T10YIE",
       "frequency": "daily",
       "unit": "%"
     },
     "hy": {
-      "value": 363.0,
-      "asof": "2026-12-07",
+      "value": 360.0,
+      "asof": "2026-12-08",
       "source": "FRED / BAMLH0A0HYM2",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "frequency": "daily",
