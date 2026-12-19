@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:12:31Z",
+  "generated_at": "2026-12-19T00:36:59Z",
   "mode": "fred_synced_plus_manual_ism_capex",
   "notes": "Initial researched snapshot for 2026-10-27. Update from FRED to replace market indicators. Monthly qualitative indicators require release checks.",
   "metrics": {
@@ -12,40 +12,40 @@
       "unit": "USD/bbl"
     },
     "dgs2": {
-      "value": 4.71,
-      "asof": "2026-12-16",
+      "value": 4.81,
+      "asof": "2026-12-17",
       "source": "FRED / DGS2",
       "url": "https://fred.stlouisfed.org/series/DGS2",
       "frequency": "daily",
       "unit": "%"
     },
     "dgs10": {
-      "value": 4.9,
-      "asof": "2026-12-16",
+      "value": 4.99,
+      "asof": "2026-12-17",
       "source": "FRED / DGS10",
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "frequency": "daily",
       "unit": "%"
     },
     "dgs30": {
-      "value": 5.3,
-      "asof": "2026-12-16",
+      "value": 5.38,
+      "asof": "2026-12-17",
       "source": "FRED / DGS30",
       "url": "https://fred.stlouisfed.org/series/DGS30",
       "frequency": "daily",
       "unit": "%"
     },
     "tips10": {
-      "value": 2.81,
-      "asof": "2026-12-16",
+      "value": 2.86,
+      "asof": "2026-12-17",
       "source": "FRED / DFII10",
       "url": "https://fred.stlouisfed.org/series/DFII10",
       "frequency": "daily",
       "unit": "%"
     },
     "breakeven10": {
-      "value": 2.13,
-      "asof": "2026-12-17",
+      "value": 2.14,
+      "asof": "2026-12-18",
       "source": "FRED / T10YIE",
       "url": "https://fred.stlouisfed.org/series/T10YIE",
       "frequency": "daily",
